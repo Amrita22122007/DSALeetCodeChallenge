@@ -14,13 +14,13 @@ public:
         for(int j=0; j<n; j++){
            ans[row][col] = mat[i][j];
            col++;
-             if(col == c){
+
+           if(col == c){
             row++;
             col=0;
         }
-
         }
-       
+        
        }
        return ans;
 
