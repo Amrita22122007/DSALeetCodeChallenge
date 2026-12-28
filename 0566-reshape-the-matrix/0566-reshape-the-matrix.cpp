@@ -8,21 +8,28 @@ public:
             return mat;
         }
 
-       int row =0 , col = 0 ;
+    //    int row =0 , col = 0 ;
   
-       for(int i=0 ; i<m ; i++){
-        for(int j=0; j<n; j++){
-           ans[row][col] = mat[i][j];
-           col++;
+    //    for(int i=0 ; i<m ; i++){
+    //     for(int j=0; j<n; j++){
+    //        ans[row][col] = mat[i][j];
+    //        col++;
 
-           if(col == c){
-            row++;
-            col=0;
-        }
-        }
+    //        if(col == c){
+    //         row++;
+    //         col=0;
+    //     }
+    //     }
         
-       }
-       return ans;
+    //    }
+       
+       for(int k=0 ; k<m*n ; k++){
+         int row = k/c;
+         int col = k%c;
 
+         ans[row][col] = mat[k/n][k%n];
+       }
+ return ans;
     }
+   
 };
