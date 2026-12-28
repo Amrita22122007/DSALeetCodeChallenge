@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0560-subarray-sum-equals-k) |
+| [0566-reshape-the-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0566-reshape-the-matrix) |
 | [0704-binary-search](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/1920-build-array-from-permutation) |
 ## Prefix Sum
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/1672-richest-customer-wealth) |
