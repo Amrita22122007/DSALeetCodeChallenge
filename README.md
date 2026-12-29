@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0832-flipping-an-image](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0875-koko-eating-bananas) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0345-reverse-vowels-of-a-string](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0832-flipping-an-image](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0832-flipping-an-image) |
 ## Binary Search
 |  |
 | ------- |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0566-reshape-the-matrix) |
+| [0832-flipping-an-image](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0867-transpose-matrix) |
 | [1920-build-array-from-permutation](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/1920-build-array-from-permutation) |
 ## Prefix Sum
@@ -199,7 +202,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0566-reshape-the-matrix) |
+| [0832-flipping-an-image](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0867-transpose-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/1672-richest-customer-wealth) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
