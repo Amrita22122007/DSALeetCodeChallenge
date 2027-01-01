@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0867-transpose-matrix) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Amrita22122007/DSALeetCodeChallenge/tree/master/0867-transpose-matrix) |
